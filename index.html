@@ -11531,7 +11531,7 @@ window.addEventListener('resize',drawHist);
                 <div class="sr-memorandum-form">
                     <h3>Bestill informasjonsmemorandum</h3>
                     <p class="sr-memorandum-form-sub">Fyll ut skjemaet nedenfor, så sender vi dokumentet på e-post.</p>
-                    <form class="sr-form" action="https://formsubmit.co/aksel@vitaeinvestments.no" method="POST">
+                    <form data-vi-lead="memorandum" class="sr-form" action="https://formsubmit.co/aksel@vitaeinvestments.no" method="POST">
                         <input type="hidden" name="_subject" value="Bestilling av informasjonsmemorandum">
                         <input type="hidden" name="_captcha" value="true">
                         <input type="hidden" name="_template" value="table">
@@ -11540,20 +11540,20 @@ window.addEventListener('resize',drawHist);
                         <div class="sr-form-row">
                             <div class="sr-form-group">
                                 <label>Fornavn</label>
-                                <input type="text" name="Fornavn" placeholder="Ditt fornavn" required>
+                                <input type="text" name="Fornavn" maxlength="255" placeholder="Ditt fornavn" required>
                             </div>
                             <div class="sr-form-group">
                                 <label>Etternavn</label>
-                                <input type="text" name="Etternavn" placeholder="Ditt etternavn" required>
+                                <input type="text" name="Etternavn" maxlength="255" placeholder="Ditt etternavn" required>
                             </div>
                         </div>
                         <div class="sr-form-group">
                             <label>E-postadresse</label>
-                            <input type="email" name="E-post" placeholder="din@epost.no" required>
+                            <input type="email" name="E-post" maxlength="255" placeholder="din@epost.no" required>
                         </div>
                         <div class="sr-form-group">
                             <label>Telefonnummer</label>
-                            <input type="tel" name="Telefon" placeholder="+47 000 00 000" required>
+                            <input type="tel" name="Telefon" maxlength="32" placeholder="+47 000 00 000" required>
                         </div>
                         <div class="sr-form-consent">
                             <input type="checkbox" name="Samtykke" value="ja" required>
@@ -12129,7 +12129,7 @@ window.addEventListener('resize',drawHist);
                     </div>
                 </div>
             </div>
-            <form class="ko-form reveal" action="https://formsubmit.co/aksel@vitaeinvestments.no" method="POST">
+            <form data-vi-lead="kontakt" class="ko-form reveal" action="https://formsubmit.co/aksel@vitaeinvestments.no" method="POST">
                 <input type="hidden" name="_subject" value="Ny henvendelse fra nettsiden">
                 <input type="hidden" name="_captcha" value="false">
                 <input type="hidden" name="_template" value="table">
@@ -12138,20 +12138,20 @@ window.addEventListener('resize',drawHist);
                 <div class="ko-form-row">
                     <div class="ko-form-group">
                         <label>Fornavn</label>
-                        <input type="text" name="Fornavn" placeholder="Ditt fornavn" required>
+                        <input type="text" name="Fornavn" maxlength="255" placeholder="Ditt fornavn" required>
                     </div>
                     <div class="ko-form-group">
                         <label>Etternavn</label>
-                        <input type="text" name="Etternavn" placeholder="Ditt etternavn" required>
+                        <input type="text" name="Etternavn" maxlength="255" placeholder="Ditt etternavn" required>
                     </div>
                 </div>
                 <div class="ko-form-group">
                     <label>E-postadresse</label>
-                    <input type="email" name="E-post" placeholder="din@epost.no" required>
+                    <input type="email" name="E-post" maxlength="255" placeholder="din@epost.no" required>
                 </div>
                 <div class="ko-form-group">
                     <label>Telefonnummer</label>
-                    <input type="tel" name="Telefon" placeholder="+47 000 00 000">
+                    <input type="tel" name="Telefon" maxlength="32" placeholder="+47 000 00 000">
                 </div>
                 <div class="ko-form-group">
                     <label>Hva lurer du p&aring;?</label>
@@ -12168,7 +12168,7 @@ window.addEventListener('resize',drawHist);
                 </div>
                 <div class="ko-form-group">
                     <label>Melding</label>
-                    <textarea name="Melding" placeholder="Skriv din melding her..."></textarea>
+                    <textarea name="Melding" maxlength="1900" placeholder="Skriv din melding her..."></textarea>
                 </div>
                 <div class="ko-form-consent">
                     <input type="checkbox" required>
@@ -12830,7 +12830,7 @@ window.addEventListener('resize',drawHist);
             </button>
             <h3>F&aring; mer <em>informasjon</em></h3>
             <p>Legg igjen kontaktinformasjonen din, s&aring; sender vi deg v&aring;r selskapsrapport og relevant informasjon om muligheten.</p>
-            <form action="https://formsubmit.co/aksel@vitaeinvestments.no" method="POST">
+            <form data-vi-lead="informasjon" action="https://formsubmit.co/aksel@vitaeinvestments.no" method="POST">
                 <input type="hidden" name="_subject" value="Foresp&oslash;rsel om mer informasjon">
                 <input type="hidden" name="_captcha" value="false">
                 <input type="hidden" name="_template" value="table">
@@ -12839,20 +12839,20 @@ window.addEventListener('resize',drawHist);
                 <div class="ko-form-row">
                     <div class="ko-form-group">
                         <label>Fornavn</label>
-                        <input type="text" name="Fornavn" placeholder="Ditt fornavn" required>
+                        <input type="text" name="Fornavn" maxlength="255" placeholder="Ditt fornavn" required>
                     </div>
                     <div class="ko-form-group">
                         <label>Etternavn</label>
-                        <input type="text" name="Etternavn" placeholder="Ditt etternavn" required>
+                        <input type="text" name="Etternavn" maxlength="255" placeholder="Ditt etternavn" required>
                     </div>
                 </div>
                 <div class="ko-form-group">
                     <label>E-postadresse</label>
-                    <input type="email" name="E-post" placeholder="din@epost.no" required>
+                    <input type="email" name="E-post" maxlength="255" placeholder="din@epost.no" required>
                 </div>
                 <div class="ko-form-group">
                     <label>Telefonnummer</label>
-                    <input type="tel" name="Telefon" placeholder="+47 000 00 000" required>
+                    <input type="tel" name="Telefon" maxlength="32" placeholder="+47 000 00 000" required>
                 </div>
                 <div class="ko-form-consent">
                     <input type="checkbox" required>
@@ -13791,5 +13791,91 @@ window.addEventListener('resize',drawHist);
     })();
 
     </script>
+<script>
+/* Kundeskjemaene: henvendelsen sendes også til Vitaes kundeportal, der den blir
+   en ny henvendelse for de ansatte. Bare skjemaer med data-vi-lead sendes, og bare
+   navn, e-post, telefon og meldingen. Skjemaet går deretter alltid videre til
+   formsubmit.co som før, uansett svar, så ingen henvendelse går tapt. Formsubmit
+   fjernes først når eieren har bekreftet den første testen. */
+(function () {
+  var ENDPOINT = "https://portal.vitaeinvestments.no/api/leads";
+  var NOTES = {
+    memorandum: "Bestilte informasjonsmemorandum på nettsiden.",
+    informasjon: "Ba om mer informasjon på nettsiden."
+  };
+  if (!window.fetch || !window.FormData) return;
+  function val(data, name) {
+    var v = data.get(name);
+    return typeof v === "string" ? v.trim() : "";
+  }
+  function refParam() {
+    try {
+      var r = new URLSearchParams(window.location.search).get("ref");
+      return r && /^[A-Za-z0-9]{4,16}$/.test(r) ? r : "";
+    } catch (e) {
+      return "";
+    }
+  }
+  var forms = document.querySelectorAll("form[data-vi-lead]");
+  Array.prototype.forEach.call(forms, function (form) {
+    var sending = false;
+    function buttons(disabled) {
+      Array.prototype.forEach.call(form.querySelectorAll('button[type="submit"]'), function (b) {
+        b.disabled = disabled;
+      });
+    }
+    window.addEventListener("pageshow", function () {
+      sending = false;
+      buttons(false);
+    });
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+      if (sending) return;
+      sending = true;
+      buttons(true);
+      var data = new FormData(form);
+      var kind = form.getAttribute("data-vi-lead");
+      var message = NOTES[kind] || "";
+      if (kind === "kontakt") {
+        var emne = val(data, "Emne");
+        message = (emne ? "Emne: " + emne + "\n\n" : "") + val(data, "Melding");
+      }
+      var body = {
+        firstName: val(data, "Fornavn"),
+        lastName: val(data, "Etternavn"),
+        email: val(data, "E-post"),
+        phone: val(data, "Telefon"),
+        message: message.slice(0, 2000),
+        company_website: val(data, "_honey")
+      };
+      var ref = refParam();
+      if (ref) body.ref = ref;
+      var done = false;
+      function proceed() {
+        if (done) return;
+        done = true;
+        HTMLFormElement.prototype.submit.call(form);
+      }
+      var controller = window.AbortController ? new AbortController() : null;
+      var timer = setTimeout(function () {
+        if (controller) controller.abort();
+        proceed();
+      }, 8000);
+      fetch(ENDPOINT, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        credentials: "omit",
+        body: JSON.stringify(body),
+        signal: controller ? controller.signal : undefined
+      })
+        .catch(function () {})
+        .then(function () {
+          clearTimeout(timer);
+          proceed();
+        });
+    });
+  });
+})();
+</script>
 </body>
 </html>
